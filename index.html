@@ -1,0 +1,21 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#123e42"><meta name="description" content="Interactive study atlas for 中医内科学, Chinese–Thai medical learning and exam preparation"><title>Lucky Neike — 中医内科学</title><link rel="icon" href="assets/lucky-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar"><div class="brand"><div class="brand-mark"><svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 19C11 19 8 14 11 9c3-4 8-3 9 2 1-5 6-6 9-2 3 5 0 10-9 10Z" fill="#ddbe7f"/><path d="M21 20c0-9 5-12 10-9 4 3 3 8-2 9 5 1 6 6 2 9-5 3-10 0-10-9ZM20 21c9 0 12 5 9 10-3 4-8 3-9-2-1 5-6 6-9 2-3-5 0-10 9-10ZM19 20c0 9-5 12-10 9-4-3-3-8 2-9-5-1-6-6-2-9 5-3 10 0 10 9Z" fill="#a9deb7"/><path d="M20 14v12M14 20h12" stroke="#123f3c" stroke-width="2.7" stroke-linecap="round"/></svg></div><div class="brand-wordmark"><strong>Lucky <span>Neike</span></strong><small>中医内科 · CLINICAL ACADEMY</small></div></div>
+<div class="side-label">พื้นที่เรียนของคุณ</div>
+<button class="nav-main" data-action="overview"><span class="nav-icon">⌘</span>ภาพรวมหลักสูตร</button>
+<button class="nav-main" data-action="allquiz"><span class="nav-icon">✦</span>คลังข้อสอบ</button>
+<button class="nav-main" data-action="basics"><span class="nav-icon">◇</span>พื้นฐานการ辨证</button>
+<div class="side-label course-label">หลักสูตรจากตำรา <span>23 บท</span></div>
+<div id="navGroups" class="nav-groups"></div><div class="side-bottom">ตำรา中医内科学 · หน้า 73–418<br>สำหรับทบทวนการสอบ</div></aside>
+<div class="overlay" id="overlay"></div>
+<main class="shell">
+<header class="topbar"><button id="mobileMenu" class="icon-btn mobile-menu" aria-label="เปิดเมนู">☰</button><div id="breadcrumb" class="breadcrumb">หลักสูตร <span>/</span> <b>心系病证</b></div><div class="header-actions"><button class="search-trigger" id="openSearch"><span class="search-icon"></span><span>ค้นหาบทเรียน / 证型</span><kbd>⌘ K</kbd></button><button class="icon-btn" id="pyToggle" title="เปิดพินอินทั้งหมด">拼<span>音</span></button><div class="avatar">学</div></div></header>
+<div class="main-content" id="main"></div>
+</main>
+</div>
+<div id="pinyinPop" class="pinyin-popup" role="status" aria-live="polite" hidden></div>
+<div class="modal-back" id="searchModal" hidden><div class="search-modal"><div class="search-line"><span class="search-icon"></span><input id="searchInput" placeholder="พิมพ์ชื่อโรค อาการ หรือ 证型…" autocomplete="off"><button id="closeSearch" class="icon-btn">×</button></div><div id="searchResults" class="search-results"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="assets/lessons.js"></script><script src="assets/model.js"></script><script src="assets/thai-glossary.js"></script><script src="assets/app.js"></script>
+</body></html>
